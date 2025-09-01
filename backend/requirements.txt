@@ -1,0 +1,6 @@
+Flask
+flask-cors
+pandas
+xlsxwriter
+requests
+beautifulsoup4
